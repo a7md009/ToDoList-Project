@@ -1,2 +1,2 @@
 # ToDoList-Project
-Three-Tier ToDo List Application using C#
+Three-Tier ToDoList – C# Desktop Application
